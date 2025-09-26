@@ -1,0 +1,91 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Sacramento&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+body {
+  background-image: url(https://user0514.cdnw.net/shared/img/thumb/reai_68A42s_TP_V.jpg);
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ヘッダー */
+header {
+  text-align: center;
+  padding: 20px 10px;
+  background: rgba(0, 0, 0, 0.4);
+}
+h1 {
+  font-family: 'Sacramento', cursive;
+  font-size: 64px;
+  margin: 0;
+}
+h2 {
+  font-size: 20px;
+  font-weight: 400;
+  margin-top: 5px;
+}
+
+/* ナビゲーション */
+nav {
+  margin-top: 15px;
+}
+.nav__list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+}
+.nav__list li a {
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.nav__list li a:hover {
+  color: #FFD700;
+}
+
+/* Hero セクション */
+.hero {
+  height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.4);
+  border-radius: 12px;
+  margin: 40px;
+}
+.hero h1 {
+  font-size: 72px;
+  color: #FFD700;
+}
+.hero p {
+  font-size: 24px;
+  margin-top: 15px;
+}
+
+/* フッター */
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+  .nav__list {
+    flex-direction: column;
+    gap: 15px;
+  }
+  h1 { font-size: 48px; }
+  h2 { font-size: 16px; }
+}

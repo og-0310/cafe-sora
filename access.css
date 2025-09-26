@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Sacramento&family=Noto+Sans+JP:wght@400;700&display=swap');
+
+body {
+  background: #fff;
+  margin: 0;
+  font-family: 'Noto Sans JP', sans-serif;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ヘッダー */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #6b4226;
+  color: white;
+}
+h1 {
+  font-family: 'Sacramento', cursive;
+  font-size: 56px;
+  margin: 0;
+}
+
+/* ナビゲーション */
+.nav__list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 0;
+  margin-top: 15px;
+}
+.nav__list li a {
+  font-size: 18px;
+  color: white;
+  text-decoration: none;
+}
+.nav__list li a:hover {
+  color: #FFD700;
+}
+
+/* アクセスマップ */
+.access-map iframe {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+/* 営業時間 */
+.access-info {
+  max-width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+.access-info table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.access-info th, .access-info td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+.access-info th {
+  background: #f5f0e6;
+  font-weight: bold;
+}
+
+/* フッター */
+footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 15px;
+  background: #6b4226;
+  color: white;
+}
